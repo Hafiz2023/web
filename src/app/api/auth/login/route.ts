@@ -2,13 +2,20 @@ import { NextResponse } from 'next/server';
 import dbConnect from '@/lib/db';
 import { User } from '@/lib/models';
 
+import bcrypt from 'bcryptjs';
+
 export async function POST(request: Request) {
     await dbConnect();
     try {
         const { email, password } = await request.json();
         const user = await User.findOne({ email });
 
-        if (!user || user.password !== password) { // In real app, use bcrypt
+        if (!user) {
+            return NextResponse.json({ success: false, error: 'Invalid credentials' }, { status: 401 });
+        }
+
+        const isMatch = await bcrypt.compare(password, user.password);
+        if (!isMatch) {
             return NextResponse.json({ success: false, error: 'Invalid credentials' }, { status: 401 });
         }
 

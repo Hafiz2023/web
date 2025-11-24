@@ -1,3 +1,10 @@
+/**
+ * Navbar Component
+ * 
+ * This component renders the main navigation bar of the application.
+ * It includes the logo, navigation links (Home, Schedule, Services, Contact, etc.),
+ * and handles responsive mobile menu toggling.
+ */
 'use client';
 
 import Link from 'next/link';

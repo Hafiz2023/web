@@ -1,3 +1,9 @@
+/**
+ * BookingForm Component
+ * 
+ * This component renders the search form for booking bus tickets.
+ * It allows users to select origin, destination, and travel date.
+ */
 'use client';
 
 import { useState } from 'react';

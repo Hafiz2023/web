@@ -1,9 +1,15 @@
+/**
+ * Booking Page
+ * 
+ * This page handles the seat selection and passenger details for booking a specific bus.
+ * It visualizes the bus layout, manages seat selection state, and collects passenger information.
+ */
 'use client';
 
 import { useState, useEffect, use } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
-import Navbar from '@/components/Navbar';
-import Footer from '@/components/Footer';
+import Navbar from '@/components/layout/Navbar';
+import Footer from '@/components/layout/Footer';
 
 export default function BookSeat({ params }: { params: Promise<{ id: string }> }) {
     const router = useRouter();

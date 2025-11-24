@@ -1,28 +1,34 @@
+/**
+ * Services Page
+ * 
+ * This page lists all the services offered by the company.
+ * It uses ServiceCard components to link to detailed service pages.
+ */
 'use client';
 
-import Navbar from '@/components/Navbar';
-import Footer from '@/components/Footer';
+import Navbar from '@/components/layout/Navbar';
+import Footer from '@/components/layout/Footer';
+import ServiceCard from '@/components/services/ServiceCard';
 
 export default function Services() {
     const services = [
-        { title: 'Luxury Travel', icon: '🚌', desc: 'Experience premium comfort with our luxury buses featuring reclining seats and ample legroom.' },
-        { title: 'Cargo Service', icon: '📦', desc: 'Fast and secure cargo delivery across Pakistan with real-time tracking.' },
-        { title: 'Online Booking', icon: '💻', desc: 'Convenient online ticketing system available 24/7 via our website and mobile app.' },
-        { title: 'Corporate Hire', icon: '🤝', desc: 'Specialized transport solutions for corporate events and employee commuting.' },
+        { title: 'Luxury Travel', icon: '🚌', description: 'Experience premium comfort with our luxury buses featuring reclining seats and ample legroom.', href: '/services/travel' },
+        { title: 'Cargo Service', icon: '📦', description: 'Fast and secure cargo delivery across Pakistan with real-time tracking.', href: '/services/cargo' },
+        { title: 'Online Booking', icon: '💻', description: 'Convenient online ticketing system available 24/7 via our website and mobile app.', href: '/services/online-booking' },
+        { title: 'Corporate Hire', icon: '🤝', description: 'Specialized transport solutions for corporate events and employee commuting.', href: '/services/corporate' },
     ];
 
     return (
         <main style={{ background: '#f8fafc', minHeight: '100vh' }}>
             <Navbar />
             <div className="container" style={{ paddingTop: '4rem', paddingBottom: '4rem' }}>
-                <h1 className="heading" style={{ textAlign: 'center' }}>Our Services</h1>
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: '2rem', marginTop: '3rem' }}>
+                <h1 className="heading" style={{ textAlign: 'center', marginBottom: '1rem' }}>Our Services</h1>
+                <p style={{ textAlign: 'center', color: '#64748b', maxWidth: '600px', margin: '0 auto 4rem auto' }}>
+                    We offer a wide range of transport and logistics solutions tailored to your needs.
+                </p>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '2rem' }}>
                     {services.map((s, i) => (
-                        <div key={i} className="card" style={{ textAlign: 'center' }}>
-                            <div style={{ fontSize: '3rem', marginBottom: '1rem' }}>{s.icon}</div>
-                            <h3 style={{ marginBottom: '1rem', color: 'var(--primary)' }}>{s.title}</h3>
-                            <p style={{ color: '#64748b' }}>{s.desc}</p>
-                        </div>
+                        <ServiceCard key={i} {...s} />
                     ))}
                 </div>
             </div>

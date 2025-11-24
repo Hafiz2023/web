@@ -1,7 +1,13 @@
+/**
+ * Contact Page
+ * 
+ * This page contains the contact form and contact information.
+ * Users can send messages to the support team.
+ */
 'use client';
 
-import Navbar from '@/components/Navbar';
-import Footer from '@/components/Footer';
+import Navbar from '@/components/layout/Navbar';
+import Footer from '@/components/layout/Footer';
 import { useState } from 'react';
 
 export default function Contact() {

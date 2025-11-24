@@ -1,8 +1,15 @@
+/**
+ * Dashboard Page
+ * 
+ * This is the admin dashboard for managing buses, orders, and users.
+ * It is protected and should only be accessible to admin users.
+ * It provides functionality to add/delete buses and view all orders.
+ */
 'use client';
 
 import { useState, useEffect } from 'react';
-import Navbar from '@/components/Navbar';
-import Footer from '@/components/Footer';
+import Navbar from '@/components/layout/Navbar';
+import Footer from '@/components/layout/Footer';
 import styles from './dashboard.module.css';
 
 export default function Dashboard() {

@@ -1,3 +1,9 @@
+/**
+ * Footer Component
+ * 
+ * This component renders the footer section of the application.
+ * It displays company information, quick links, contact details, and copyright notice.
+ */
 import Link from 'next/link';
 
 export default function Footer() {
@@ -22,13 +28,13 @@ export default function Footer() {
                     </div>
                     <div>
                         <h3 style={{ fontSize: '1.2rem', marginBottom: '1rem', color: 'white' }}>Contact Us</h3>
-                        <p style={{ color: '#94a3b8', marginBottom: '0.5rem' }}>UAN: 111-007-008</p>
-                        <p style={{ color: '#94a3b8', marginBottom: '0.5rem' }}>Email: info@daewoo.com.pk</p>
+                        <p style={{ color: '#94a3b8', marginBottom: '0.5rem' }}>PAK 0329-4078880</p>
+                        <p style={{ color: '#94a3b8', marginBottom: '0.5rem' }}>Email: info@daewooexpress.com.pk</p>
                         <p style={{ color: '#94a3b8' }}>Head Office: Lahore, Pakistan</p>
                     </div>
                 </div>
                 <div style={{ borderTop: '1px solid #334155', paddingTop: '2rem', textAlign: 'center', color: '#64748b' }}>
-                    &copy; {new Date().getFullYear()} Daewoo Express. All rights reserved.
+                    &copy; {new Date().getFullYear()} Hafiz Daewoo Express. All rights reserved.
                 </div>
             </div>
         </footer>

@@ -1,9 +1,16 @@
+/**
+ * Payment Page
+ * 
+ * This page handles the payment processing for a booking.
+ * It displays order details, allows users to select a payment method (Card, JazzCash, EasyPaisa),
+ * and generates a ticket upon successful payment.
+ */
 'use client';
 
 import { useState, useEffect, use } from 'react';
 import { useRouter } from 'next/navigation';
-import Navbar from '@/components/Navbar';
-import Footer from '@/components/Footer';
+import Navbar from '@/components/layout/Navbar';
+import Footer from '@/components/layout/Footer';
 import jsPDF from 'jspdf';
 
 export default function Payment({ params }: { params: Promise<{ id: string }> }) {

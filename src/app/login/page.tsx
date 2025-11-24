@@ -1,9 +1,15 @@
+/**
+ * Login Page
+ * 
+ * This page allows users to log in to their accounts.
+ * It supports email/password login and provides a mock Google login option.
+ */
 'use client';
 
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import Navbar from '@/components/Navbar';
-import Footer from '@/components/Footer';
+import Navbar from '@/components/layout/Navbar';
+import Footer from '@/components/layout/Footer';
 
 export default function Login() {
     const router = useRouter();
